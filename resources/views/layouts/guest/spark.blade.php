@@ -14,7 +14,7 @@
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="{{ asset('spark-admin/assets/images/favicon.ico') }}">
 
-    <!-- Spark Admin CSS -->
+    <!-- Law Practice Management CSS -->
     <link rel="stylesheet" href="{{ asset('spark-admin/assets/libs/bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('spark-admin/assets/libs/bootstrap-icons/bootstrap-icons.css') }}">
     <link rel="stylesheet" href="{{ asset('spark-admin/assets/css/main.css') }}">
@@ -24,7 +24,7 @@
 <body>
     @yield('content')
 
-    <!-- Spark Admin JS -->
+    <!-- Law Practice Management JS -->
     <script src="{{ asset('spark-admin/assets/libs/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
     <script src="{{ asset('spark-admin/assets/js/auth.js') }}"></script>
 

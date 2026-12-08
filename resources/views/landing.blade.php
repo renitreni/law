@@ -2,7 +2,7 @@
 
 @section('styles')
     <style>
-        /* Landing page — reuses Spark Admin design tokens from main.css */
+        /* Landing page — reuses Law Practice Management design tokens from main.css */
         .landing-wrapper {
             min-height: 100vh;
             display: flex;

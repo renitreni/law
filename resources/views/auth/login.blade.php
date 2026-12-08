@@ -15,7 +15,7 @@
             <!-- Brand Identity -->
             <a href="{{ url('/') }}" class="login-brand text-decoration-none">
                 <i class="bi bi-asterisk"></i>
-                <span>Spark Admin</span>
+                <span>Law Practice Management</span>
             </a>
 
             <p class="login-subtitle">Please sign in to access your dashboard</p>
